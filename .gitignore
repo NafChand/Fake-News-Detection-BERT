@@ -1,0 +1,7 @@
+newenv/
+notebooks/saved_weights.pt
+notebooks/tmp_dir/
+notebooks/data/
+.DS_Store
+*.pyc
+__pycache__/
